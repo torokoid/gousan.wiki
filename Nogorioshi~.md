@@ -87,7 +87,7 @@ https://torokoid.github.io/gousan/
 
 
 
-
+from Hideyuki,Takahashi
 
 
 郷さん、皆様
@@ -145,7 +145,7 @@ https://torokoid.github.io/gousan/
 
 
 
-
+From Sakae,Hara
 
 
 マッチャン 連絡ありがとうございます。またみんなで集まりましょう。
