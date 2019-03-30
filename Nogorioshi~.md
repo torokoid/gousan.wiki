@@ -86,6 +86,8 @@ https://torokoid.github.io/gousan/
 
 
 
+***
+
 
 from Hideyuki,Takahashi
 
@@ -143,6 +145,8 @@ from Hideyuki,Takahashi
 >   
 
 
+
+***
 
 
 From Sakae,Hara
